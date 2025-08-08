@@ -1,6 +1,6 @@
 # StudentAppBackend
 
-After
+pull app image from docker
 ```bash
 docker pull ghcr.io/rajeshm20/studentappbackend:latest
 ```
