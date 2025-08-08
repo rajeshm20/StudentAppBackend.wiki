@@ -79,21 +79,21 @@ FLUSH PRIVILEGES;
 
 Make sure your .env file in the Vapor project root includes:
 
-DB_HOST=127.0.0.1
-DB_PORT=3306
-DB_USER=vapor_user
-DB_PASSWORD=StrongPassword123!
-DB_NAME=student_db
+`DB_HOST=127.0.0.1`
+`DB_PORT=3306`
+`DB_USER=vapor_user`
+`DB_PASSWORD=StrongPassword123!`
+`DB_NAME=student_db`
 
 
 ✅ SQL: Create students Table
 
-CREATE TABLE students (
-  id BINARY(16) NOT NULL PRIMARY KEY,
-  name VARCHAR(100) NOT NULL,
-  email VARCHAR(150) NOT NULL UNIQUE,
-  passwordHash TEXT NOT NULL,
-  created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
-  updated_at DATETIME DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
-);
+__CREATE TABLE students (__
+  __id BINARY(16) NOT NULL PRIMARY KEY,__
+  __name VARCHAR(100) NOT NULL,__
+  __email VARCHAR(150) NOT NULL UNIQUE,__
+  __passwordHash TEXT NOT NULL,__
+  __created_at DATETIME DEFAULT CURRENT_TIMESTAMP,__
+  __updated_at DATETIME DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP__
+__);__
 
