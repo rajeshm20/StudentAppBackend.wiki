@@ -79,11 +79,11 @@ FLUSH PRIVILEGES;
 
 Make sure your .env file in the Vapor project root includes:
 
-`DB_HOST=127.0.0.1`
-`DB_PORT=3306`
-`DB_USER=vapor_user`
-`DB_PASSWORD=StrongPassword123!`
-`DB_NAME=student_db`
+DB_HOST=127.0.0.1 \n
+DB_PORT=3306 \n
+DB_USER=vapor_user
+DB_PASSWORD=StrongPassword123!
+DB_NAME=student_db
 
 
 ✅ SQL: Create students Table
