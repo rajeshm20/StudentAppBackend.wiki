@@ -21,17 +21,17 @@ gantt
     title Engineering Milestones Progression
     dateFormat  YYYY-MM-DD
     section Completed
-    Phase 0: Server Foundation & Setup            :done, 2026-06-01, 2026-07-15
-    Phase 1: Security Hardening & Authentication   :done, 2026-07-16, 2026-08-15
-    Phase 2: Staging Migration & Validation        :done, 2026-08-16, 2026-09-01
-    Phase 3: Production Cutover Rehearsal         :done, 2026-09-02, 2026-09-10
-    Phase 4: Cutover / Switch (v2.0.0)             :done, 2026-09-11, 2026-09-13
+    Phase 0 - Server Foundation & Setup            :done, p0, 2026-06-01, 2026-07-15
+    Phase 1 - Security Hardening & Authentication  :done, p1, 2026-07-16, 2026-08-15
+    Phase 2 - Staging Migration & Validation       :done, p2, 2026-08-16, 2026-09-01
+    Phase 3 - Production Cutover Rehearsal         :done, p3, 2026-09-02, 2026-09-10
+    Phase 4 - Cutover / Switch (v2.0.0)            :done, p4, 2026-09-11, 2026-09-13
     section In Progress
-    Phase 5: Post-Cutover Verification & Cleanup   :active, 2026-09-14, 2026-09-20
+    Phase 5 - Post-Cutover Verification & Cleanup  :active, p5, 2026-09-14, 2026-09-20
     section Future Workstreams
-    Phase 6: Multi-Tenant School Domain            :2026-09-21, 2026-10-15
-    Phase 7: Classroom & Teacher Modules           :2026-10-16, 2026-11-15
-    Phase 8: APNs Push Notifications & Redis       :2026-11-16, 2026-12-15
+    Phase 6 - Multi-Tenant School Domain           :p6, 2026-09-21, 2026-10-15
+    Phase 7 - Classroom & Teacher Modules          :p7, 2026-10-16, 2026-11-15
+    Phase 8 - APNs Push Notifications & Redis      :p8, 2026-11-16, 2026-12-15
 ```
 
 ### ✅ Phase 0: Server Foundation & Toolchain (Completed)
